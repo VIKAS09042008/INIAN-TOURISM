@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore India - Tourism</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Popular Destinations</a></li>
+                <li><a href="#culture">Cultural Experience</a></li>
+                <li><a href="#tips">Travel Tips</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Homepage Section -->
+    <section id="home">
+        <div class="hero">
+            <h1>Welcome to India</h1>
+            <p>Discover the beauty, culture, and adventure awaiting you in India</p>
+        </div>
+    </section>
+
+    <!-- Popular Destinations -->
+    <section id="destinations">
+        <h2>Popular Destinations</h2>
+        <div class="destinations-list">
+            <div class="destination">
+                <img src="images/taj-mahal.jpg" alt="Taj Mahal">
+                <h3>Taj Mahal</h3>
+                <p>Visit one of the Seven Wonders of the World.</p>
+            </div>
+            <div class="destination">
+                <img src="images/kerala.jpg" alt="Kerala Backwaters">
+                <h3>Kerala Backwaters</h3>
+                <p>Relax in the serene beauty of Kerala's backwaters.</p>
+            </div>
+            <div class="destination">
+                <img src="images/rishikesh.jpg" alt="Rishikesh">
+                <h3>Rishikesh</h3>
+                <p>Explore the spiritual heart of India and the gateway to the Himalayas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cultural Experience -->
+    <section id="culture">
+        <h2>Experience Indian Culture</h2>
+        <p>India is known for its rich cultural heritage, festivals, traditional arts, and diverse cuisine. Immerse yourself in the colorful and vibrant traditions that make India a one-of-a-kind destination.</p>
+        <div class="culture-events">
+            <h3>Festivals</h3>
+            <p>Experience Diwali, Holi, Durga Puja, and many more!</p>
+            <h3>Traditional Cuisine</h3>
+            <p>Indulge in the flavors of Indian food from regional cuisines like Punjabi, South Indian, and Rajasthani.</p>
+        </div>
+    </section>
+
+    <!-- Travel Tips -->
+    <section id="tips">
+        <h2>Travel Tips</h2>
+        <ul>
+            <li>Best time to visit: October to March</li>
+            <li>Dress modestly when visiting religious sites</li>
+            <li>Stay hydrated and carry a water bottle</li>
+            <li>Use local transport for an authentic experience</li>
+            <li>Respect local customs and traditions</li>
+        </ul>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Your Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="message">Your Message:</label>
+            <textarea id="message" name="message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Explore India. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
